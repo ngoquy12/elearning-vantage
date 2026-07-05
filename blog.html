@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <script>(function(){const savedTheme=localStorage.getItem("theme");const prefersDark=window.matchMedia("(prefers-color-scheme: dark)").matches;const theme=savedTheme||(prefersDark?"dark":"light");document.documentElement.setAttribute("data-theme",theme);})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title data-i18n="blog_meta_title">Vantage Blog | Kiến thức Công nghệ & Kỹ năng học tập</title>
+  <meta name="title" content="Vantage Blog | Kiến thức Công nghệ & Kỹ năng học tập">
+  <meta name="description" content="Chuyên mục chia sẻ lộ trình học lập trình, bí quyết học trực tuyến hiệu quả và định hướng nghề nghiệp từ chuyên gia tại Vantage Academy.">
+  <link rel="canonical" href="https://vantage-academy.edu/blog.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vantage-academy.edu/blog.html">
+  <meta property="og:title" content="Vantage Blog | Kiến thức Công nghệ & Kỹ năng học tập">
+  <meta property="og:description" content="Chuyên mục chia sẻ lộ trình học lập trình, bí quyết học trực tuyến hiệu quả và định hướng nghề nghiệp.">
+  <meta property="og:image" content="https://picsum.photos/seed/blog-index/1200/630">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://vantage-academy.edu/blog.html">
+  <meta property="twitter:title" content="Vantage Blog | Kiến thức Công nghệ & Kỹ năng học tập">
+  <meta property="twitter:description" content="Chuyên mục chia sẻ lộ trình học lập trình, bí quyết học trực tuyến hiệu quả và định hướng nghề nghiệp.">
+  <meta property="twitter:image" content="https://picsum.photos/seed/blog-index/1200/630">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD Breadcrumbs -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://vantage-academy.edu/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://vantage-academy.edu/blog.html"
+        }
+      ]
+    }
+  </script>
+  
+  <!-- JSON-LD Blog Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Vantage Blog",
+      "description": "Cổng thông tin giáo dục, chia sẻ kinh nghiệm học tập và công nghệ của Vantage Academy.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Vantage Academy",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://vantage-academy.edu/assets/logo.png"
+        }
+      }
+    }
+  </script>
+  <link rel="alternate" hreflang="vi" href="https://vantage-academy.edu/blog.html">
+  <link rel="alternate" hreflang="en" href="https://vantage-academy.edu/blog.html">
+  <link rel="alternate" hreflang="ja" href="https://vantage-academy.edu/blog.html">
+  <link rel="alternate" hreflang="x-default" href="https://vantage-academy.edu/blog.html">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="Vantage Academy Home" data-i18n-aria-label="aria_home_logo">
+        <span class="logo-dot"></span>
+        <span data-i18n="logo_text">Vantage Academy</span>
+      </a>
+      
+      <nav class="nav" id="main-nav" aria-label="Menu điều hướng" data-i18n-aria-label="aria_nav">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Trang chủ</a>
+        <a href="courses.html" class="nav-link" data-i18n="nav_courses">Khóa học</a>
+        <a href="about.html" class="nav-link" data-i18n="nav_about">Giới thiệu</a>
+        <a href="blog.html" class="nav-link active" data-i18n="nav_blog">Blog</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav_contact">Liên hệ</a>
+        <div class="header-actions-mobile">
+          <a href="courses.html" class="btn btn-secondary btn-sm btn-full" data-i18n="btn_explore">Khám phá</a>
+          <a href="contact.html" class="btn btn-primary btn-sm btn-full" data-i18n="btn_get_started">Đăng ký ngay</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="courses.html" class="btn btn-secondary btn-sm" data-i18n="btn_explore">Khám phá</a>
+        <a href="contact.html" class="btn btn-primary btn-sm" data-i18n="btn_get_started">Đăng ký ngay</a>
+      </div>
+
+      <button class="menu-btn" aria-controls="main-nav" aria-expanded="false" aria-label="Mở Menu" data-i18n-aria-label="aria_menu_btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--bg-dark)" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main style="margin-top: var(--header-height); flex-grow: 1;">
+    <section class="section" style="background-color: var(--bg-primary); position: relative; overflow: hidden; padding-bottom: 2rem;">
+      <div class="bg-grid-lines"></div>
+      <div class="container" style="position: relative; z-index: 1;">
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb" data-i18n-aria-label="aria_breadcrumb">
+          <a href="index.html" data-i18n="nav_home">Home</a>
+          <span class="breadcrumbs-separator">/</span>
+          <span class="breadcrumbs-current" data-i18n="blog_breadcrumb">Blog</span>
+        </nav>
+
+        <!-- Pinned / Featured Post (DESIGN_VARIANCE: 6) -->
+        <div class="featured-card">
+          <div class="featured-img-wrapper">
+            <span class="badge badge-secondary" style="position: absolute; top: 1.5rem; left: 1.5rem; z-index: 2;" data-i18n="blog_badge_featured">Featured</span>
+            <img src="https://picsum.photos/seed/route/800/500" alt="Lộ trình học lập trình chi tiết cho người mới bắt đầu" data-i18n-alt="blog_popular_title1" class="featured-img" loading="lazy">
+          </div>
+          <div class="featured-content">
+            <div class="course-meta" style="margin-bottom: 1rem;">
+              <span class="badge badge-primary" data-i18n="blog_filter_tech">Technology</span>
+              <span class="course-meta-item" data-i18n="date">04/07/2026</span>
+              <span class="course-meta-item" data-i18n="bullet">&bull;</span>
+              <span class="course-meta-item"><span data-i18n="blog_read_time_10">10</span> <span data-i18n="blog_read_time_suffix">min read</span></span>
+            </div>
+            <h2 class="featured-title">
+              <a href="blog/lo-trinh-hoc-lap-trinh-cho-nguoi-moi-bat-dau.html" data-i18n="blog_popular_title1">Programming Roadmap for Beginners</a>
+            </h2>
+            <p class="featured-excerpt" data-i18n="blog_popular_desc1">
+              Bắt đầu hành trình lập trình từ con số 0. Bài viết này phác thảo chi tiết các bước chọn ngôn ngữ, phương pháp tư duy thuật toán và cách thực hành để xây dựng sự nghiệp vững vàng.
+            </p>
+            <div class="course-footer" style="padding-top: 1.5rem;">
+              <div class="course-instructor">
+                <img src="https://picsum.photos/seed/marcus/80/80" alt="Marcus Chen" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                <span class="instructor-name" data-i18n="instructor_marcus">Marcus Chen</span>
+              </div>
+              <a href="blog/lo-trinh-hoc-lap-trinh-cho-nguoi-moi-bat-dau.html" class="btn btn-primary btn-sm" data-i18n="blog_btn_read_more">Read More &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2-Column Layout (Content and Sidebar) -->
+        <div class="blog-grid-layout">
+          <!-- Main Blog Posts List -->
+          <div>
+            <!-- Category filter tabs -->
+            <div class="category-filter-nav">
+              <button class="category-filter-btn active" data-category="all" data-i18n="blog_filter_all">All Articles</button>
+              <button class="category-filter-btn" data-category="hoc-tap" data-i18n="blog_filter_study">Effective Learning</button>
+              <button class="category-filter-btn" data-category="cong-nghe" data-i18n="blog_filter_tech">Technology</button>
+              <button class="category-filter-btn" data-category="ky-nang" data-i18n="blog_filter_skills">Soft Skills</button>
+              <button class="category-filter-btn" data-category="tin-tuc" data-i18n="blog_filter_news">Course News</button>
+            </div>
+
+            <!-- Posts Cards list -->
+            <div class="blog-cards-grid" id="blog-posts-container">
+              <!-- Post 1 -->
+              <article class="course-card" data-category="hoc-tap" data-title="5 phuong phap hoc online hieu qua" data-tags="study,tips,online">
+                <div class="course-img-wrapper">
+                  <span class="badge badge-primary course-badge" data-i18n="blog_filter_study">Học tập hiệu quả</span>
+                  <img src="https://picsum.photos/seed/study/600/400" alt="Hình ảnh người học online tập trung cùng laptop" data-i18n-alt="blog_post1_title" class="course-img" loading="lazy">
+                </div>
+                <div class="course-content">
+                  <div class="course-meta">
+                    <span class="course-meta-item" data-i18n="date">05/07/2026</span>
+                    <span class="course-meta-item" data-i18n="bullet">&bull;</span>
+                    <span class="course-meta-item"><span data-i18n="blog_read_time_6">6</span> <span data-i18n="blog_read_time_suffix">min read</span></span>
+                  </div>
+                  <h3 class="course-title">
+                    <a href="blog/5-phuong-phap-hoc-online-hieu-qua.html" data-i18n="blog_post1_title">5 phương pháp học online hiệu quả</a>
+                  </h3>
+                  <p class="course-desc"><span data-i18n="blog_post1_desc">Học trực tuyến đòi hỏi tính kỷ luật cao. Khám phá 5 kỹ thuật tối ưu hóa không gian, thời gian và sự tập trung để đạt kết quả xuất sắc.</span></p>
+                  <div class="course-footer">
+                    <div class="course-instructor">
+                      <img src="https://picsum.photos/seed/elena/80/80" alt="Elena Rostova" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                      <span class="instructor-name" data-i18n="instructor_elena">Elena Rostova</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Post 2 -->
+              <article class="course-card" data-category="ky-nang" data-title="cach chon khoa hoc phu hop voi muc tieu nghe nghiep" data-tags="career,skills,choice">
+                <div class="course-img-wrapper">
+                  <span class="badge badge-primary course-badge" data-i18n="blog_filter_skills">Kỹ năng mềm</span>
+                  <img src="https://picsum.photos/seed/career/600/400" alt="Chọn lựa lộ trình học tập và phát triển nghề nghiệp" data-i18n-alt="blog_post2_title" class="course-img" loading="lazy">
+                </div>
+                <div class="course-content">
+                  <div class="course-meta">
+                    <span class="course-meta-item" data-i18n="date">02/07/2026</span>
+                    <span class="course-meta-item" data-i18n="bullet">&bull;</span>
+                    <span class="course-meta-item"><span data-i18n="blog_read_time_8">8</span> <span data-i18n="blog_read_time_suffix">min read</span></span>
+                  </div>
+                  <h3 class="course-title">
+                    <a href="blog/cach-chon-khoa-hoc-phu-hop-voi-muc-tieu-nghe-nghiep.html" data-i18n="blog_post2_title">Cách chọn khóa học phù hợp với mục tiêu nghề nghiệp</a>
+                  </h3>
+                  <p class="course-desc"><span data-i18n="blog_post2_desc">Lựa chọn chương trình học thông minh dựa trên kỹ năng hiện có, nhu cầu thị trường và lộ trình thăng tiến mong muốn của bạn.</span></p>
+                  <div class="course-footer">
+                    <div class="course-instructor">
+                      <img src="https://picsum.photos/seed/sarah/80/80" alt="Sarah Jenkins" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                      <span class="instructor-name" data-i18n="instructor_sarah">Sarah Jenkins</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Post 3 (Extra to support filter) -->
+              <article class="course-card" data-category="cong-nghe" data-title="xu huong phat trien edtech nam 2026" data-tags="ai,technology,edtech">
+                <div class="course-img-wrapper">
+                  <span class="badge badge-primary course-badge" data-i18n="blog_filter_tech">Công nghệ</span>
+                  <img src="https://picsum.photos/seed/edtech/600/400" alt="Học máy và mô hình giáo dục thông minh" data-i18n-alt="blog_post3_title" class="course-img" loading="lazy">
+                </div>
+                <div class="course-content">
+                  <div class="course-meta">
+                    <span class="course-meta-item" data-i18n="date">25/06/2026</span>
+                    <span class="course-meta-item" data-i18n="bullet">&bull;</span>
+                    <span class="course-meta-item"><span data-i18n="blog_read_time_7">7</span> <span data-i18n="blog_read_time_suffix">min read</span></span>
+                  </div>
+                  <h3 class="course-title">
+                    <a href="#" data-i18n="blog_post3_title">Xu hướng phát triển EdTech nổi bật năm 2026</a>
+                  </h3>
+                  <p class="course-desc"><span data-i18n="blog_post3_desc">Trí tuệ nhân tạo tạo sinh đang cá nhân hóa trải nghiệm học tập như thế nào? Tìm hiểu các công cụ học tập tương lai.</span></p>
+                  <div class="course-footer">
+                    <div class="course-instructor">
+                      <img src="https://picsum.photos/seed/instructor4/80/80" alt="Alistair Vance" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                      <span class="instructor-name" data-i18n="instructor_alistair">Alistair Vance</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Post 4 (Extra for pagination/filter load) -->
+              <article class="course-card" data-category="tin-tuc" data-title="ra mat chuong trinh dao tao thiet ke spatial ui" data-tags="ui,design,news" style="display: none;">
+                <div class="course-img-wrapper">
+                  <span class="badge badge-primary course-badge" data-i18n="blog_filter_news">Tin tức khóa học</span>
+                  <img src="https://picsum.photos/seed/spatialui/600/400" alt="Giao diện thiết kế không gian thông minh" data-i18n-alt="blog_post4_title" class="course-img" loading="lazy">
+                </div>
+                <div class="course-content">
+                  <div class="course-meta">
+                    <span class="course-meta-item" data-i18n="date">18/06/2026</span>
+                    <span class="course-meta-item" data-i18n="bullet">&bull;</span>
+                    <span class="course-meta-item"><span data-i18n="blog_read_time_5">5</span> <span data-i18n="blog_read_time_suffix">min read</span></span>
+                  </div>
+                  <h3 class="course-title">
+                    <a href="#" data-i18n="blog_post4_title">Ra mắt chương trình đào tạo thiết kế Spatial UI</a>
+                  </h3>
+                  <p class="course-desc"><span data-i18n="blog_post4_desc">Khóa học mới nhất nghiên cứu nguyên lý bố cục không gian, thị giác 3D cho các thiết bị kính thông minh thế hệ mới.</span></p>
+                  <div class="course-footer">
+                    <div class="course-instructor">
+                      <img src="https://picsum.photos/seed/elena/80/80" alt="Elena Rostova" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                      <span class="instructor-name" data-i18n="instructor_elena">Elena Rostova</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Load more pagination button -->
+            <div class="pagination-container" id="pagination-wrapper">
+              <button class="btn btn-secondary" id="load-more-btn" data-i18n="blog_btn_load_more">Xem thêm bài viết</button>
+            </div>
+          </div>
+
+          <!-- Sidebar Column -->
+          <aside class="sidebar-wrapper">
+            <!-- Search Box Widget -->
+            <div class="sidebar-widget">
+              <h3 class="widget-title" data-i18n="blog_widget_search">Tìm kiếm</h3>
+              <form class="search-widget-form" id="search-form" onsubmit="event.preventDefault();">
+                <input type="text" class="search-widget-input" id="search-input" placeholder="Tìm bài viết..." data-i18n-placeholder="blog_placeholder_search">
+                <svg class="search-widget-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </form>
+            </div>
+
+            <!-- Popular Posts Widget -->
+            <div class="sidebar-widget">
+              <h3 class="widget-title" data-i18n="blog_widget_popular">Bài viết tiêu biểu</h3>
+              <div class="popular-posts-list">
+                <a href="blog/lo-trinh-hoc-lap-trinh-cho-nguoi-moi-bat-dau.html" class="popular-post-item">
+                  <img src="https://picsum.photos/seed/route/150/150" alt="Lộ trình học lập trình" data-i18n-alt="blog_popular_title1" class="popular-post-thumb" loading="lazy">
+                  <div class="popular-post-info">
+                    <h4 class="popular-post-title" data-i18n="blog_popular_title1">Lộ trình học lập trình cho người mới bắt đầu</h4>
+                    <span class="popular-post-date" data-i18n="date">04/07/2026</span>
+                  </div>
+                </a>
+                <a href="blog/5-phuong-phap-hoc-online-hieu-qua.html" class="popular-post-item">
+                  <img src="https://picsum.photos/seed/study/150/150" alt="5 phương pháp học online" data-i18n-alt="blog_popular_title2" class="popular-post-thumb" loading="lazy">
+                  <div class="popular-post-info">
+                    <h4 class="popular-post-title" data-i18n="blog_popular_title2">5 phương pháp học online hiệu quả tối ưu</h4>
+                    <span class="popular-post-date" data-i18n="date">05/07/2026</span>
+                  </div>
+                </a>
+                <a href="blog/cach-chon-khoa-hoc-phu-hop-voi-muc-tieu-nghe-nghiep.html" class="popular-post-item">
+                  <img src="https://picsum.photos/seed/career/150/150" alt="Cách chọn khóa học phù hợp mục tiêu nghề nghiệp" data-i18n-alt="blog_popular_title3" class="popular-post-thumb" loading="lazy">
+                  <div class="popular-post-info">
+                    <h4 class="popular-post-title" data-i18n="blog_popular_title3">Cách chọn khóa học phù hợp với mục tiêu nghề nghiệp</h4>
+                    <span class="popular-post-date" data-i18n="date">02/07/2026</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <!-- Tag Cloud Widget -->
+            <div class="sidebar-widget">
+              <h3 class="widget-title" data-i18n="blog_widget_tags">Từ khóa</h3>
+              <div class="tag-cloud">
+                <a href="#" class="tag-cloud-link active" data-tag="all" data-i18n="blog_tag_all">Tất cả</a>
+                <a href="#" class="tag-cloud-link" data-tag="study" data-i18n="blog_tag_study">Học tập</a>
+                <a href="#" class="tag-cloud-link" data-tag="tips" data-i18n="blog_tag_tips">Mẹo học</a>
+                <a href="#" class="tag-cloud-link" data-tag="online" data-i18n="blog_tag_online">Online</a>
+                <a href="#" class="tag-cloud-link" data-tag="career" data-i18n="blog_tag_career">Nghề nghiệp</a>
+                <a href="#" class="tag-cloud-link" data-tag="skills" data-i18n="blog_tag_skills">Kỹ năng</a>
+                <a href="#" class="tag-cloud-link" data-tag="technology" data-i18n="blog_tag_technology">Công nghệ</a>
+                <a href="#" class="tag-cloud-link" data-tag="ui" data-i18n="blog_tag_ui">Thiết kế</a>
+              </div>
+            </div>
+
+            <!-- Newsletter Signup Widget -->
+            <div class="sidebar-widget">
+              <h3 class="widget-title" data-i18n="blog_widget_newsletter">Bản tin học thuật</h3>
+              <p style="font-size: 0.85rem; line-height: 1.5; color: var(--text-muted); margin-bottom: 1.25rem;">
+                <span data-i18n="blog_widget_newsletter_desc">Nhận bài viết phân tích công nghệ và ưu đãi các khóa học mới nhất trực tiếp vào hộp thư của bạn hàng tuần.</span>
+              </p>
+              <form class="newsletter-form-container" id="sidebar-newsletter-form" novalidate>
+                <div class="form-group" style="margin-bottom: 1rem;">
+                  <label for="newsletter-email" class="form-label" style="display:none;" data-i18n="contact_label_email">Email</label>
+                  <input type="email" class="form-input" id="newsletter-email" placeholder="Địa chỉ email của bạn..." data-i18n-placeholder="blog_placeholder_email" style="font-size: 0.85rem; padding: 0.75rem 1rem;" required>
+                  <span id="newsletter-error" style="font-size: 0.75rem; color: var(--feedback-error); display: none; margin-top: 0.25rem;"></span>
+                </div>
+                <button type="submit" class="btn btn-primary btn-sm btn-full" id="newsletter-submit-btn" data-i18n="blog_widget_newsletter_btn">Đăng ký nhận tin</button>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related/Recommended Articles Section at the bottom -->
+    <section class="section" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-light);">
+      <div class="container">
+        <div style="margin-bottom: 3rem;">
+          <span class="badge badge-primary" style="margin-bottom: 1rem;" data-i18n="blog_related_badge">Gợi ý cho bạn</span>
+          <h2 data-i18n="blog_related_title">Bài viết bạn có thể quan tâm</h2>
+        </div>
+
+        <div class="grid grid-cols-3">
+          <!-- Recommended 1 -->
+          <article class="course-card">
+            <div class="course-img-wrapper" style="aspect-ratio: 16/10;">
+              <span class="badge badge-primary course-badge" data-i18n="blog_filter_skills">Kỹ năng mềm</span>
+              <img src="https://picsum.photos/seed/productivity/600/400" alt="Tăng cường hiệu suất làm việc và học tập" data-i18n-alt="blog_related_post1_title" class="course-img" loading="lazy">
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span class="course-meta-item" data-i18n="date">12/06/2026</span>
+                <span class="course-meta-item" data-i18n="bullet">&bull;</span>
+                <span class="course-meta-item"><span data-i18n="blog_read_time_5">5</span> <span data-i18n="blog_read_time_suffix">min read</span></span>
+              </div>
+              <h3 class="course-title" style="font-size:1.15rem;">
+                <a href="#" data-i18n="blog_related_post1_title">Bí quyết quản lý thời gian khi vừa học vừa làm</a>
+              </h3>
+              <p class="course-desc" style="font-size: 0.85rem;"><span data-i18n="blog_related_post1_desc">Cân bằng cuộc sống bận rộn nhờ phương pháp Time-Blocking và quy tắc 2 phút đơn giản.</span></p>
+              <div class="course-footer">
+                <div class="course-instructor">
+                  <img src="https://picsum.photos/seed/sarah/80/80" alt="Sarah Jenkins" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                  <span class="instructor-name" data-i18n="instructor_sarah">Sarah Jenkins</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Recommended 2 -->
+          <article class="course-card">
+            <div class="course-img-wrapper" style="aspect-ratio: 16/10;">
+              <span class="badge badge-primary course-badge" data-i18n="blog_filter_study">Học tập hiệu quả</span>
+              <img src="https://picsum.photos/seed/notes/600/400" alt="Phương pháp ghi chép hiệu quả khoa học" data-i18n-alt="blog_related_post2_title" class="course-img" loading="lazy">
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span class="course-meta-item" data-i18n="date">08/06/2026</span>
+                <span class="course-meta-item" data-i18n="bullet">&bull;</span>
+                <span class="course-meta-item"><span data-i18n="blog_read_time_7">7</span> <span data-i18n="blog_read_time_suffix">min read</span></span>
+              </div>
+              <h3 class="course-title" style="font-size:1.15rem;">
+                <a href="#" data-i18n="blog_related_post2_title">Phương pháp Cornell: Ghi chép thông minh để nhớ lâu</a>
+              </h3>
+              <p class="course-desc" style="font-size: 0.85rem;"><span data-i18n="blog_related_post2_desc">Hướng dẫn chi tiết hệ thống ghi chú chia cột giúp lưu giữ thông tin lên đến 80% kiến thức.</span></p>
+              <div class="course-footer">
+                <div class="course-instructor">
+                  <img src="https://picsum.photos/seed/elena/80/80" alt="Elena Rostova" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                  <span class="instructor-name" data-i18n="instructor_elena">Elena Rostova</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Recommended 3 -->
+          <article class="course-card">
+            <div class="course-img-wrapper" style="aspect-ratio: 16/10;">
+              <span class="badge badge-primary course-badge" data-i18n="blog_filter_tech">Công nghệ</span>
+              <img src="https://picsum.photos/seed/chat/600/400" alt="Sử dụng chatbot AI trong học tập" data-i18n-alt="blog_related_post3_title" class="course-img" loading="lazy">
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <span class="course-meta-item" data-i18n="date">01/06/2026</span>
+                <span class="course-meta-item" data-i18n="bullet">&bull;</span>
+                <span class="course-meta-item"><span data-i18n="blog_read_time_9">9</span> <span data-i18n="blog_read_time_suffix">phút đọc</span></span>
+              </div>
+              <h3 class="course-title" style="font-size:1.15rem;">
+                <a href="#" data-i18n="blog_related_post3_title">Cách viết prompt AI để giải bài tập lập trình hiệu quả</a>
+              </h3>
+              <p class="course-desc" style="font-size: 0.85rem;"><span data-i18n="blog_related_post3_desc">Học cách xem chatbot AI như một người hướng dẫn thông minh thay vì chép code đối phó.</span></p>
+              <div class="course-footer">
+                <div class="course-instructor">
+                  <img src="https://picsum.photos/seed/marcus/80/80" alt="Marcus Chen" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                  <span class="instructor-name" data-i18n="instructor_marcus">Marcus Chen</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="global-footer"></footer>
+
+  <!-- Main scripts -->
+  <script src="main.js"></script>
+
+  <!-- Interactive filter scripts for blog.html -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const posts = Array.from(document.querySelectorAll('#blog-posts-container article'));
+      const categoryBtns = document.querySelectorAll('.category-filter-btn');
+      const tagLinks = document.querySelectorAll('.tag-cloud-link');
+      const searchInput = document.getElementById('search-input');
+      const loadMoreBtn = document.getElementById('load-more-btn');
+      const paginationWrapper = document.getElementById('pagination-wrapper');
+
+      let currentCategory = 'all';
+      let currentTag = 'all';
+      let searchQuery = '';
+      let visibleLimit = 2; // Default showing 2 cards initially to demo "Load more"
+
+      // Function to filter articles based on parameters
+      function applyFilter() {
+        let matchingCount = 0;
+        
+        posts.forEach(post => {
+          const postCat = post.getAttribute('data-category');
+          const postTags = post.getAttribute('data-tags').split(',');
+          const postTitle = post.getAttribute('data-title').toLowerCase();
+          
+          const matchesCat = (currentCategory === 'all' || postCat === currentCategory);
+          const matchesTag = (currentTag === 'all' || postTags.includes(currentTag));
+          const matchesSearch = (!searchQuery || postTitle.includes(searchQuery.toLowerCase()));
+
+          if (matchesCat && matchesTag && matchesSearch) {
+            matchingCount++;
+            if (matchingCount <= visibleLimit) {
+              post.style.display = 'flex';
+            } else {
+              post.style.display = 'none';
+            }
+          } else {
+            post.style.display = 'none';
+          }
+        });
+
+        // Toggle visibility of Load More button
+        const totalMatches = posts.filter(post => {
+          const postCat = post.getAttribute('data-category');
+          const postTags = post.getAttribute('data-tags').split(',');
+          const postTitle = post.getAttribute('data-title').toLowerCase();
+          
+          return (currentCategory === 'all' || postCat === currentCategory) &&
+                 (currentTag === 'all' || postTags.includes(currentTag)) &&
+                 (!searchQuery || postTitle.includes(searchQuery));
+        }).length;
+
+        if (visibleLimit >= totalMatches) {
+          paginationWrapper.style.display = 'none';
+        } else {
+          paginationWrapper.style.display = 'flex';
+        }
+
+        if (totalMatches === 0) {
+          // If no results, show placeholder message (or simple layout log)
+          let noResultsMsg = document.getElementById('no-results-message');
+          if (!noResultsMsg) {
+            noResultsMsg = document.createElement('div');
+            noResultsMsg.id = 'no-results-message';
+            noResultsMsg.style.textAlign = 'center';
+            noResultsMsg.style.gridColumn = '1 / -1';
+            noResultsMsg.style.padding = '3rem 1rem';
+            noResultsMsg.style.color = 'var(--text-muted)';
+            noResultsMsg.innerHTML = '<p>Không tìm thấy bài viết nào phù hợp.</p>';
+            document.getElementById('blog-posts-container').appendChild(noResultsMsg);
+          }
+        } else {
+          const noResultsMsg = document.getElementById('no-results-message');
+          if (noResultsMsg) noResultsMsg.remove();
+        }
+      }
+
+      // Category click event
+      categoryBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          categoryBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentCategory = btn.getAttribute('data-category');
+          visibleLimit = 2; // Reset view limit
+          applyFilter();
+        });
+      });
+
+      // Tag click event
+      tagLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          tagLinks.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          currentTag = link.getAttribute('data-tag');
+          visibleLimit = 2;
+          applyFilter();
+        });
+      });
+
+      // Search input change event
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value.trim().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); // strip accents roughly
+        visibleLimit = 2;
+        applyFilter();
+      });
+
+      // Load More button click
+      loadMoreBtn.addEventListener('click', () => {
+        visibleLimit += 2;
+        applyFilter();
+      });
+
+      // Sidebar Newsletter simulation
+      const newsForm = document.getElementById('sidebar-newsletter-form');
+      const newsEmail = document.getElementById('newsletter-email');
+      const newsError = document.getElementById('newsletter-error');
+      const newsSubmitBtn = document.getElementById('newsletter-submit-btn');
+
+      newsForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        newsError.style.display = 'none';
+        newsEmail.style.borderColor = '';
+
+        if (!newsEmail.value.trim()) {
+          newsError.textContent = 'Vui lòng điền email của bạn.';
+          newsError.style.display = 'block';
+          newsEmail.style.borderColor = 'var(--feedback-error)';
+          return;
+        }
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(newsEmail.value.trim())) {
+          newsError.textContent = 'Vui lòng nhập đúng định dạng email.';
+          newsError.style.display = 'block';
+          newsEmail.style.borderColor = 'var(--feedback-error)';
+          return;
+        }
+
+        // Mock tactical loading
+        newsSubmitBtn.disabled = true;
+        const originalText = newsSubmitBtn.textContent;
+        newsSubmitBtn.textContent = 'Đang đăng ký...';
+
+        setTimeout(() => {
+          newsForm.innerHTML = `
+            <div style="background-color: var(--accent-light); border: 1px solid var(--accent-primary); color: var(--accent-primary); border-radius: var(--radius-md); padding: 1rem; text-align: center; font-size: 0.85rem; font-weight:600;">
+              Đăng ký thành công! Kiểm tra hộp thư của bạn nhé.
+            </div>
+          `;
+        }, 1200);
+      });
+
+      // Initial filter load
+      applyFilter();
+    });
+  </script>
+</body>
+</html>

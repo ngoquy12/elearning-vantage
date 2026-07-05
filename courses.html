@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){const savedTheme=localStorage.getItem("theme");const prefersDark=window.matchMedia("(prefers-color-scheme: dark)").matches;const theme=savedTheme||(prefersDark?"dark":"light");document.documentElement.setAttribute("data-theme",theme);})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title data-i18n="courses_meta_title">Browse Professional Online Courses | Vantage Academy</title>
+  <meta name="title" content="Browse Professional Online Courses | Vantage Academy">
+  <meta name="description" content="Explore our catalog of advanced online courses in engineering, product design, AI, and leadership. Taught by principal industry experts. Filter and search.">
+  <link rel="canonical" href="https://vantage-academy.edu/courses.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vantage-academy.edu/courses.html">
+  <meta property="og:title" content="Browse Professional Online Courses | Vantage Academy">
+  <meta property="og:description" content="Explore our catalog of advanced online courses in engineering, product design, AI, and leadership.">
+  <meta property="og:image" content="https://vantage-academy.edu/assets/og-courses.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://vantage-academy.edu/courses.html">
+  <meta property="twitter:title" content="Browse Professional Online Courses | Vantage Academy">
+  <meta property="twitter:description" content="Explore our catalog of advanced online courses in engineering, product design, AI, and leadership.">
+  <meta property="twitter:image" content="https://vantage-academy.edu/assets/og-courses.jpg">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Breadcrumbs and Courses List Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vantage-academy.edu/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Courses",
+          "item": "https://vantage-academy.edu/courses.html"
+        }
+      ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Vantage Academy Course Directory",
+      "description": "Catalog of all high-end specialized courses available at Vantage Academy.",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Course",
+            "name": "Next.js Enterprise Architecture",
+            "description": "Master robust structures, API routing, server state, performance caching strategies, and security configuration for massive production codebases.",
+            "provider": {
+              "@type": "Organization",
+              "name": "Vantage Academy",
+              "sameAs": "https://vantage-academy.edu/"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Course",
+            "name": "UI Design Foundations & Spatial Logic",
+            "description": "Dive deep into typographic hierarchies, calibrated color palettes, interactive states, bento layout grids, and premium motion systems.",
+            "provider": {
+              "@type": "Organization",
+              "name": "Vantage Academy",
+              "sameAs": "https://vantage-academy.edu/"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Course",
+            "name": "Advanced Machine Learning Pipelines",
+            "description": "Deploy production-ready ML and DL systems. Understand CI/CD for models, feature stores, drift monitoring, and resource optimization.",
+            "provider": {
+              "@type": "Organization",
+              "name": "Vantage Academy",
+              "sameAs": "https://vantage-academy.edu/"
+            }
+          }
+        }
+      ]
+    }
+  </script>
+  <link rel="alternate" hreflang="vi" href="https://vantage-academy.edu/courses.html">
+  <link rel="alternate" hreflang="en" href="https://vantage-academy.edu/courses.html">
+  <link rel="alternate" hreflang="ja" href="https://vantage-academy.edu/courses.html">
+  <link rel="alternate" hreflang="x-default" href="https://vantage-academy.edu/courses.html">
+</head>
+<body>
+
+  <!-- Sticky Navigation Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="Vantage Academy Home" data-i18n-aria-label="aria_home_logo">
+        <span class="logo-dot"></span>
+        <span data-i18n="logo_text">Vantage Academy</span>
+      </a>
+      
+      <nav class="nav" id="main-nav" aria-label="Main Navigation" data-i18n-aria-label="aria_nav">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+        <a href="courses.html" class="nav-link active" data-i18n="nav_courses">Courses</a>
+        <a href="about.html" class="nav-link" data-i18n="nav_about">About</a>
+        <a href="blog.html" class="nav-link" data-i18n="nav_blog">Blog</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a>
+        <div class="header-actions-mobile">
+          <a href="courses.html" class="btn btn-secondary btn-sm btn-full" data-i18n="btn_explore">Explore Courses</a>
+          <a href="contact.html" class="btn btn-primary btn-sm btn-full" data-i18n="btn_get_started">Get Started</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="courses.html" class="btn btn-secondary btn-sm" data-i18n="btn_explore">Explore Courses</a>
+        <a href="contact.html" class="btn btn-primary btn-sm" data-i18n="btn_get_started">Get Started</a>
+      </div>
+
+      <button class="menu-btn" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle Menu" data-i18n-aria-label="aria_menu_btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--bg-dark)" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main style="margin-top: var(--header-height); flex-grow: 1;">
+    <section class="section" style="background-color: var(--bg-primary);">
+      <div class="container">
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb" data-i18n-aria-label="aria_breadcrumb">
+          <a href="index.html" data-i18n="nav_home">Home</a>
+          <span class="breadcrumbs-separator">/</span>
+          <span class="breadcrumbs-current" data-i18n="courses_breadcrumb">Courses</span>
+        </nav>
+
+        <div style="margin-bottom: 3rem;">
+          <h1 style="color: var(--bg-dark); margin-bottom: 0.5rem;" data-i18n="courses_catalog_title">Academy Programs</h1>
+          <p style="max-width: 60ch;" data-i18n="courses_catalog_desc">Refine your technical expertise. Browse our catalog of highly concentrated, expert-led professional curricula.</p>
+        </div>
+
+        <!-- Filter and Search Bar -->
+        <div class="filter-bar">
+          <div class="filter-group">
+            <label for="search-input" class="form-label" data-i18n="courses_label_search">Search Curriculum</label>
+            <input type="text" id="search-input" class="form-input" placeholder="e.g. Next.js, Architecture, Rust" data-i18n-placeholder="courses_placeholder_search">
+          </div>
+          
+          <div class="filter-group">
+            <label for="category-select" class="form-label" data-i18n="courses_label_domain">Domain</label>
+            <select id="category-select" class="form-select">
+              <option value="all" data-i18n="courses_domain_all">All Domains</option>
+              <option value="engineering" data-i18n="engineering_title">Engineering</option>
+              <option value="design" data-i18n="design_title">Product Design</option>
+              <option value="ai" data-i18n="ai_title">AI & Analytics</option>
+              <option value="leadership" data-i18n="leadership_title">Leadership</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="sort-select" class="form-label" data-i18n="courses_label_sort">Sort By</label>
+            <select id="sort-select" class="form-select">
+              <option value="featured" data-i18n="courses_sort_featured">Featured First</option>
+              <option value="price-asc" data-i18n="courses_sort_price_asc">Price: Low to High</option>
+              <option value="price-desc" data-i18n="courses_sort_price_desc">Price: High to Low</option>
+              <option value="title-asc" data-i18n="courses_sort_title_asc">Title: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Courses Grid Container -->
+        <div class="grid grid-cols-3" id="courses-grid">
+          <!-- Course Card 1 -->
+          <article class="course-card" data-category="engineering" data-price="189" data-title="Next.js Enterprise Architecture">
+            <div class="course-img-wrapper">
+              <span class="badge badge-primary course-badge" data-i18n="engineering_title">Engineering</span>
+              <img src="https://picsum.photos/seed/engineer/600/400" alt="Code lines layout representing corporate scale application" data-i18n-alt="index_alt_nextjs" class="course-img" loading="lazy">
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-i18n="course_32_hours">32 Hours</span>
+                </div>
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  <span data-i18n="course_8_modules">8 Modules</span>
+                </div>
+              </div>
+              <h3 class="course-title">
+                <a href="course-detail.html" data-i18n="nextjs_title">Next.js Enterprise Architecture</a>
+              </h3>
+              <p class="course-desc" data-i18n="nextjs_desc">Master robust structures, API routing, server state, performance caching strategies, and security configuration for massive production codebases.</p>
+              <div class="course-footer">
+                <div class="course-instructor">
+                  <img src="https://picsum.photos/seed/marcus/80/80" alt="Marcus Chen Profile" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                  <span class="instructor-name" data-i18n="instructor_marcus">Marcus Chen</span>
+                </div>
+                <div class="course-price-box">
+                  <span class="course-price-amount" data-i18n="price">$189</span>
+                  <span class="course-price-original" data-i18n="price">$249</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course Card 2 -->
+          <article class="course-card" data-category="design" data-price="149" data-title="UI Design Foundations & Spatial Logic">
+            <div class="course-img-wrapper">
+              <span class="badge badge-primary course-badge" data-i18n="design_title">Product Design</span>
+              <img src="https://picsum.photos/seed/design/600/400" alt="Visual representation of UI layout elements and shadows" data-i18n-alt="index_alt_design" class="course-img" loading="lazy">
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-i18n="course_26_hours">26 Hours</span>
+                </div>
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  <span data-i18n="course_6_modules">6 Modules</span>
+                </div>
+              </div>
+              <h3 class="course-title">
+                <a href="course-detail.html" data-i18n="design_foundations_title">UI Design Foundations & Spatial Logic</a>
+              </h3>
+              <p class="course-desc" data-i18n="design_foundations_desc">Dive deep into typographic hierarchies, calibrated color palettes, interactive states, bento layout grids, and premium motion systems.</p>
+              <div class="course-footer">
+                <div class="course-instructor">
+                  <img src="https://picsum.photos/seed/elena/80/80" alt="Elena Rostova Profile" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                  <span class="instructor-name" data-i18n="instructor_elena">Elena Rostova</span>
+                </div>
+                <div class="course-price-box">
+                  <span class="course-price-amount" data-i18n="price">$149</span>
+                  <span class="course-price-original" data-i18n="price">$199</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course Card 3 -->
+          <article class="course-card" data-category="ai" data-price="229" data-title="Advanced Machine Learning Pipelines">
+            <div class="course-img-wrapper">
+              <span class="badge badge-primary course-badge" data-i18n="ai_title">AI & Analytics</span>
+              <img src="https://picsum.photos/seed/ai/600/400" alt="Abstract rendering of deep learning nodes" data-i18n-alt="index_alt_ai" class="course-img" loading="lazy">
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-i18n="course_38_hours">38 Hours</span>
+                </div>
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  <span data-i18n="course_10_modules">10 Modules</span>
+                </div>
+              </div>
+              <h3 class="course-title">
+                <a href="course-detail.html" data-i18n="ml_pipelines_title">Advanced Machine Learning Pipelines</a>
+              </h3>
+              <p class="course-desc" data-i18n="ml_pipelines_desc">Deploy production-ready ML and DL systems. Understand CI/CD for models, feature stores, drift monitoring, and resource optimization.</p>
+              <div class="course-footer">
+                <div class="course-instructor">
+                  <img src="https://picsum.photos/seed/sarah/80/80" alt="Sarah Jenkins Profile" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                  <span class="instructor-name" data-i18n="instructor_sarah">Sarah Jenkins</span>
+                </div>
+                <div class="course-price-box">
+                  <span class="course-price-amount" data-i18n="price">$229</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course Card 4 -->
+          <article class="course-card" data-category="engineering" data-price="199" data-title="Systems Design & High Availability">
+            <div class="course-img-wrapper">
+              <span class="badge badge-primary course-badge" data-i18n="engineering_title">Engineering</span>
+              <img src="https://picsum.photos/seed/system/600/400" alt="Flowcharts showing system components design" data-i18n-alt="index_alt_systems" class="course-img" loading="lazy">
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-i18n="course_28_hours">28 Hours</span>
+                </div>
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  <span data-i18n="course_7_modules">7 Modules</span>
+                </div>
+              </div>
+              <h3 class="course-title">
+                <a href="course-detail.html" data-i18n="course_systems_title">Systems Design & High Availability</a>
+              </h3>
+              <p class="course-desc" data-i18n="course_systems_desc">Master load balancers, caching replication systems, partition strategies, consensus databases, and API gateways for enterprise scales.</p>
+              <div class="course-footer">
+                <div class="course-instructor">
+                  <img src="https://picsum.photos/seed/marcus/80/80" alt="Marcus Chen Profile" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                  <span class="instructor-name" data-i18n="instructor_marcus">Marcus Chen</span>
+                </div>
+                <div class="course-price-box">
+                  <span class="course-price-amount" data-i18n="price">$199</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course Card 5 -->
+          <article class="course-card" data-category="design" data-price="99" data-title="Framer Motion & Fluid Interactions">
+            <div class="course-img-wrapper">
+              <span class="badge badge-primary course-badge" data-i18n="design_title">Product Design</span>
+              <img src="https://picsum.photos/seed/motion/600/400" alt="Curves indicating smooth animation transitions" data-i18n-alt="index_alt_motion" class="course-img" loading="lazy">
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-i18n="course_18_hours">18 Hours</span>
+                </div>
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  <span data-i18n="course_5_modules">5 Modules</span>
+                </div>
+              </div>
+              <h3 class="course-title">
+                <a href="course-detail.html" data-i18n="course_framer_title">Framer Motion & Fluid Interactions</a>
+              </h3>
+              <p class="course-desc" data-i18n="course_framer_desc">Breathe life into static applications. Master spring physics, scroll animations, layoutId transitions, and responsive gesture handlers.</p>
+              <div class="course-footer">
+                <div class="course-instructor">
+                  <img src="https://picsum.photos/seed/elena/80/80" alt="Elena Rostova Profile" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                  <span class="instructor-name" data-i18n="instructor_elena">Elena Rostova</span>
+                </div>
+                <div class="course-price-box">
+                  <span class="course-price-amount" data-i18n="price">$99</span>
+                  <span class="course-price-original" data-i18n="price">$129</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course Card 6 -->
+          <article class="course-card" data-category="leadership" data-price="159" data-title="Technical Product Management Blueprint">
+            <div class="course-img-wrapper">
+              <span class="badge badge-primary course-badge" data-i18n="leadership_title">Leadership</span>
+              <img src="https://picsum.photos/seed/lead/600/400" alt="A whiteboard layout representing roadmapping" data-i18n-alt="index_alt_lead" class="course-img" loading="lazy">
+            </div>
+            <div class="course-content">
+              <div class="course-meta">
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-i18n="course_22_hours">22 Hours</span>
+                </div>
+                <div class="course-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  <span data-i18n="course_6_modules">6 Modules</span>
+                </div>
+              </div>
+              <h3 class="course-title">
+                <a href="course-detail.html" data-i18n="course_pm_title">Technical Product Management Blueprint</a>
+              </h3>
+              <p class="course-desc" data-i18n="course_pm_desc">Bridge the gap between business strategy and system architecture. Master PRDs, technical roadmaps, telemetry design, and sprint metrics.</p>
+              <div class="course-footer">
+                <div class="course-instructor">
+                  <img src="https://picsum.photos/seed/instructor3/500/500" alt="Sarah Jenkins Profile" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar" loading="lazy">
+                  <span class="instructor-name" data-i18n="instructor_sarah">Sarah Jenkins</span>
+                </div>
+                <div class="course-price-box">
+                  <span class="course-price-amount" data-i18n="price">$159</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty State Container -->
+        <div id="empty-state" style="display: none; text-align: center; padding: 4rem 2rem; background-color: var(--bg-secondary); border: 1px solid var(--border-light); border-radius: var(--radius-lg); margin-top: 2rem;">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1.5" style="margin-bottom: 1.5rem;">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <h3 style="color: var(--bg-dark); margin-bottom: 0.5rem;" data-i18n="courses_empty_title">No Curriculums Found</h3>
+          <p style="max-width: 45ch; margin: 0 auto 1.5rem auto;" data-i18n="courses_empty_desc">Adjust your keywords or selected domain filters to find matching courses.</p>
+          <button class="btn btn-secondary btn-sm" id="reset-filters-btn" data-i18n="courses_btn_reset">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer" id="global-footer"></footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+  <!-- Client-side filtering script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('search-input');
+      const categorySelect = document.getElementById('category-select');
+      const sortSelect = document.getElementById('sort-select');
+      const coursesGrid = document.getElementById('courses-grid');
+      const emptyState = document.getElementById('empty-state');
+      const resetBtn = document.getElementById('reset-filters-btn');
+      
+      const courseCards = Array.from(document.querySelectorAll('.course-card'));
+
+      // Check URL parameters for starting category (e.g. ?category=engineering)
+      const urlParams = new URLSearchParams(window.location.search);
+      const catParam = urlParams.get('category');
+      if (catParam) {
+        categorySelect.value = catParam;
+      }
+
+      function filterAndSortCourses() {
+        const query = searchInput.value.toLowerCase().trim();
+        const selectedCategory = categorySelect.value;
+        const selectedSort = sortSelect.value;
+
+        let visibleCount = 0;
+
+        // Filtering
+        courseCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          const title = card.querySelector('.course-title a').textContent.toLowerCase();
+          const desc = card.querySelector('.course-desc').textContent.toLowerCase();
+          
+          const matchesCategory = (selectedCategory === 'all' || category === selectedCategory);
+          const matchesSearch = (title.includes(query) || desc.includes(query));
+
+          if (matchesCategory && matchesSearch) {
+            card.style.display = 'flex';
+            visibleCount++;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        // Toggle Empty State
+        if (visibleCount === 0) {
+          coursesGrid.style.display = 'none';
+          emptyState.style.display = 'block';
+        } else {
+          coursesGrid.style.display = 'grid';
+          emptyState.style.display = 'none';
+        }
+
+        // Sorting
+        const visibleCards = courseCards.filter(card => card.style.display !== 'none');
+        
+        visibleCards.sort((a, b) => {
+          const priceA = parseFloat(a.getAttribute('data-price'));
+          const priceB = parseFloat(b.getAttribute('data-price'));
+          const titleA = a.getAttribute('data-title');
+          const titleB = b.getAttribute('data-title');
+
+          if (selectedSort === 'price-asc') {
+            return priceA - priceB;
+          } else if (selectedSort === 'price-desc') {
+            return priceB - priceA;
+          } else if (selectedSort === 'title-asc') {
+            return titleA.localeCompare(titleB);
+          } else {
+            // "featured" default - sort by DOM order (original order)
+            return courseCards.indexOf(a) - courseCards.indexOf(b);
+          }
+        });
+
+        // Re-append cards in the sorted order
+        visibleCards.forEach(card => {
+          coursesGrid.appendChild(card);
+        });
+      }
+
+      // Event Listeners
+      searchInput.addEventListener('input', filterAndSortCourses);
+      categorySelect.addEventListener('change', filterAndSortCourses);
+      sortSelect.addEventListener('change', filterAndSortCourses);
+
+      resetBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        categorySelect.value = 'all';
+        sortSelect.value = 'featured';
+        filterAndSortCourses();
+      });
+
+      // Run initially
+      filterAndSortCourses();
+    });
+  </script>
+</body>
+</html>

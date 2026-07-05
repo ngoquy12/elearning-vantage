@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){const savedTheme=localStorage.getItem("theme");const prefersDark=window.matchMedia("(prefers-color-scheme: dark)").matches;const theme=savedTheme||(prefersDark?"dark":"light");document.documentElement.setAttribute("data-theme",theme);})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <title data-i18n="course_detail_meta_title">Next.js Enterprise Architecture Course | Vantage Academy</title>
+  <meta name="title" content="Next.js Enterprise Architecture Course | Vantage Academy">
+  <meta name="description" content="Master performance caching, server components, SSR architectures, routing, and security in Next.js. Become a systems architect. Certifications included.">
+  <link rel="canonical" href="https://vantage-academy.edu/course-detail.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vantage-academy.edu/course-detail.html">
+  <meta property="og:title" content="Next.js Enterprise Architecture Course | Vantage Academy">
+  <meta property="og:description" content="Master performance caching, server components, SSR architectures, routing, and security in Next.js.">
+  <meta property="og:image" content="https://vantage-academy.edu/assets/og-detail.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://vantage-academy.edu/course-detail.html">
+  <meta property="twitter:title" content="Next.js Enterprise Architecture Course | Vantage Academy">
+  <meta property="twitter:description" content="Master performance caching, server components, SSR architectures, routing, and security in Next.js.">
+  <meta property="twitter:image" content="https://vantage-academy.edu/assets/og-detail.jpg">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Course Detail and Breadcrumb Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vantage-academy.edu/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Courses",
+          "item": "https://vantage-academy.edu/courses.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Next.js Enterprise Architecture",
+          "item": "https://vantage-academy.edu/course-detail.html"
+        }
+      ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Next.js Enterprise Architecture",
+      "description": "Master robust structures, API routing, server state, performance caching strategies, and security configuration for massive production codebases.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Vantage Academy",
+        "sameAs": "https://vantage-academy.edu/"
+      },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "Online",
+        "courseWorkload": "PT32H"
+      },
+      "offers": {
+        "@type": "Offer",
+        "category": "Paid",
+        "price": "189",
+        "priceCurrency": "USD"
+      }
+    }
+  </script>
+  <link rel="alternate" hreflang="vi" href="https://vantage-academy.edu/course-detail.html">
+  <link rel="alternate" hreflang="en" href="https://vantage-academy.edu/course-detail.html">
+  <link rel="alternate" hreflang="ja" href="https://vantage-academy.edu/course-detail.html">
+  <link rel="alternate" hreflang="x-default" href="https://vantage-academy.edu/course-detail.html">
+</head>
+<body>
+
+  <!-- Sticky Navigation Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="Vantage Academy Home" data-i18n-aria-label="aria_home_logo">
+        <span class="logo-dot"></span>
+        <span data-i18n="logo_text">Vantage Academy</span>
+      </a>
+      
+      <nav class="nav" id="main-nav" aria-label="Main Navigation" data-i18n-aria-label="aria_nav">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+        <a href="courses.html" class="nav-link active" data-i18n="nav_courses">Courses</a>
+        <a href="about.html" class="nav-link" data-i18n="nav_about">About</a>
+        <a href="blog.html" class="nav-link" data-i18n="nav_blog">Blog</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a>
+        <div class="header-actions-mobile">
+          <a href="courses.html" class="btn btn-secondary btn-sm btn-full" data-i18n="btn_explore">Explore Courses</a>
+          <a href="contact.html" class="btn btn-primary btn-sm btn-full" data-i18n="btn_get_started">Get Started</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="courses.html" class="btn btn-secondary btn-sm" data-i18n="btn_explore">Explore Courses</a>
+        <a href="contact.html" class="btn btn-primary btn-sm" data-i18n="btn_get_started">Get Started</a>
+      </div>
+
+      <button class="menu-btn" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle Menu" data-i18n-aria-label="aria_menu_btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--bg-dark)" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main style="margin-top: var(--header-height); flex-grow: 1;">
+    <section class="section" style="background-color: var(--bg-primary);">
+      <div class="container">
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb" data-i18n-aria-label="aria_breadcrumb">
+          <a href="index.html" data-i18n="nav_home">Home</a>
+          <span class="breadcrumbs-separator">/</span>
+          <a href="courses.html" data-i18n="nav_courses">Courses</a>
+          <span class="breadcrumbs-separator">/</span>
+          <span class="breadcrumbs-current" data-i18n="course_detail_breadcrumb_detail">Next.js Enterprise Architecture</span>
+        </nav>
+
+        <!-- Main Detail Grid Layout -->
+        <div class="grid-asymmetric-2-1">
+          <!-- Course Content Column -->
+          <div style="display: flex; flex-direction: column; gap: 2rem;">
+            <div>
+              <span class="badge badge-primary" style="margin-bottom: 1rem;" data-i18n="course_detail_badge">Engineering Track</span>
+              <h1 style="color: var(--bg-dark); margin-bottom: 1rem;" data-i18n="nextjs_title">Next.js Enterprise Architecture</h1>
+              <p style="font-size: 1.1rem; line-height: 1.6; margin-bottom: 1.5rem;" data-i18n="course_detail_desc">
+                Master performance caching, server components, server action transactions, security configurations, and advanced routing strategies required to ship and scale production-grade Next.js web applications.
+              </p>
+              
+              <!-- Meta Row -->
+              <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light); padding: 1.25rem 0;">
+                <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem;">
+                  <img src="https://picsum.photos/seed/marcus/80/80" alt="Marcus Chen Profile" data-i18n-alt="blog_post_alt_instructor" class="instructor-avatar">
+                  <span style="color: var(--text-main);"><span data-i18n="course_detail_instructor_label">Instructor:</span> <strong data-i18n="instructor_marcus">Marcus Chen</strong></span>
+                </div>
+                <div style="width: 1px; background-color: var(--border-light); display: inline-block;"></div>
+                <div style="display: flex; align-items: center; gap: 0.25rem; font-size: 0.9rem; color: var(--text-main);">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span data-i18n="course_detail_hours_val">32 Hours Content</span>
+                </div>
+                <div style="width: 1px; background-color: var(--border-light); display: inline-block;"></div>
+                <div style="display: flex; align-items: center; gap: 0.25rem; font-size: 0.9rem; color: var(--text-main);">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                  <span data-i18n="course_detail_captions">English (Captions Available)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tabs Section -->
+            <div>
+              <div class="tabs-nav" role="tablist">
+                <button class="tabs-btn active" role="tab" aria-selected="true" aria-controls="curriculum-tab" id="tab-curriculum" data-i18n="course_detail_tab_curriculum">Curriculum</button>
+                <button class="tabs-btn" role="tab" aria-selected="false" aria-controls="overview-tab" id="tab-overview" data-i18n="course_detail_tab_overview">Overview</button>
+                <button class="tabs-btn" role="tab" aria-selected="false" aria-controls="instructor-tab" id="tab-instructor" data-i18n="course_detail_tab_instructor">Instructor</button>
+              </div>
+
+              <!-- Tab Panel: Curriculum -->
+              <div class="tabs-panel active" id="curriculum-tab" role="tabpanel" aria-labelledby="tab-curriculum">
+                <div class="accordion curriculum-accordion">
+                  <!-- Module 1 -->
+                  <div class="accordion-item active">
+                    <button class="accordion-header" aria-expanded="true">
+                      <span class="accordion-title" data-i18n="course_detail_m1_title">Module 1: Server and Client Runtimes</span>
+                      <div class="curriculum-meta">
+                        <span data-i18n="course_detail_m1_lectures">3 Lectures</span>
+                        <span data-i18n="course_detail_m1_duration">1hr 45m</span>
+                      </div>
+                    </button>
+                    <div class="accordion-content" style="max-height: 300px;">
+                      <div class="accordion-content-inner">
+                        <ul class="curriculum-list">
+                          <li class="curriculum-item preview">
+                            <span class="curriculum-item-title">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                              <span data-i18n="course_detail_m1_l1">1.1 Course Blueprint & Setup</span>
+                            </span>
+                            <span class="curriculum-item-duration"><span data-i18n="duration">15:24</span> <span data-i18n="course_detail_preview_tag">(Preview)</span></span>
+                          </li>
+                          <li class="curriculum-item">
+                            <span class="curriculum-item-title">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                              <span data-i18n="course_detail_m1_l2">1.2 React Server Component (RSC) Paradigm</span>
+                            </span>
+                            <span class="curriculum-item-duration" data-i18n="duration">42:15</span>
+                          </li>
+                          <li class="curriculum-item">
+                            <span class="curriculum-item-title">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                              <span data-i18n="course_detail_m1_l3">1.3 Hydration Bridges & Boundary Isolation</span>
+                            </span>
+                            <span class="curriculum-item-duration" data-i18n="duration">47:30</span>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Module 2 -->
+                  <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                      <span class="accordion-title" data-i18n="course_detail_m2_title">Module 2: Advanced Routing & Layout Logic</span>
+                      <div class="curriculum-meta">
+                        <span data-i18n="course_detail_m2_lectures">4 Lectures</span>
+                        <span data-i18n="course_detail_m2_duration">2hr 20m</span>
+                      </div>
+                    </button>
+                    <div class="accordion-content">
+                      <div class="accordion-content-inner">
+                        <ul class="curriculum-list">
+                          <li class="curriculum-item">
+                            <span class="curriculum-item-title">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                              <span data-i18n="course_detail_m2_l1">2.1 Parallel and Intercepting Route Structures</span>
+                            </span>
+                            <span class="curriculum-item-duration" data-i18n="duration">38:12</span>
+                          </li>
+                          <li class="curriculum-item">
+                            <span class="curriculum-item-title">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                              <span data-i18n="course_detail_m2_l2">2.2 Dynamic Breadcrumbs & Segment Tokens</span>
+                            </span>
+                            <span class="curriculum-item-duration" data-i18n="duration">24:45</span>
+                          </li>
+                          <li class="curriculum-item">
+                            <span class="curriculum-item-title">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                              <span data-i18n="course_detail_m2_l3">2.3 Loading skeletons and error templates</span>
+                            </span>
+                            <span class="curriculum-item-duration" data-i18n="duration">35:10</span>
+                          </li>
+                          <li class="curriculum-item">
+                            <span class="curriculum-item-title">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                              <span data-i18n="course_detail_m2_l4">2.4 Router cache and navigation prefetching</span>
+                            </span>
+                            <span class="curriculum-item-duration" data-i18n="duration">42:10</span>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Module 3 -->
+                  <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                      <span class="accordion-title" data-i18n="course_detail_m3_title">Module 3: Caching, ISR, and Data Architecture</span>
+                      <div class="curriculum-meta">
+                        <span data-i18n="course_detail_m3_lectures">3 Lectures</span>
+                        <span data-i18n="course_detail_m3_duration">2hr 05m</span>
+                      </div>
+                    </button>
+                    <div class="accordion-content">
+                      <div class="accordion-content-inner">
+                        <ul class="curriculum-list">
+                          <li class="curriculum-item">
+                            <span class="curriculum-item-title">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                              <span data-i18n="course_detail_m3_l1">3.1 The 4 Next.js Caches: Request Memoization, Data Cache, Full Route Cache, Router Cache</span>
+                            </span>
+                            <span class="curriculum-item-duration" data-i18n="duration">55:14</span>
+                          </li>
+                          <li class="curriculum-item">
+                            <span class="curriculum-item-title">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                              <span data-i18n="course_detail_m3_l2">3.2 On-Demand ISR and Tag Revalidation</span>
+                            </span>
+                            <span class="curriculum-item-duration" data-i18n="duration">38:40</span>
+                          </li>
+                          <li class="curriculum-item">
+                            <span class="curriculum-item-title">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                              <span data-i18n="course_detail_m3_l3">3.3 Streaming layout chunks with Suspense</span>
+                            </span>
+                            <span class="curriculum-item-duration" data-i18n="duration">31:12</span>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab Panel: Overview -->
+              <div class="tabs-panel" id="overview-tab" role="tabpanel" aria-labelledby="tab-overview">
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                  <div>
+                    <h3 style="margin-bottom: 0.75rem;" data-i18n="course_detail_desc_title">Description</h3>
+                    <p data-i18n="course_detail_desc_p1">
+                      Next.js is the leading framework for building modern React web interfaces. However, scaling it in enterprise settings requires a solid grasp of server-side layout trees, performance caching strategies, network optimizations, and data mutations.
+                    </p>
+                  </div>
+                  <div>
+                    <h3 style="margin-bottom: 0.75rem;" data-i18n="course_detail_learn_title">What you will learn</h3>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; color: var(--text-muted); font-size: 0.95rem;">
+                      <li style="display: flex; gap: 0.5rem; align-items: flex-start;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-i18n="course_detail_learn1">Construct layout trees that minimize hydration delays.</span>
+                      </li>
+                      <li style="display: flex; gap: 0.5rem; align-items: flex-start;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-i18n="course_detail_learn2">Configure tags and path revalidations for live caching controls.</span>
+                      </li>
+                      <li style="display: flex; gap: 0.5rem; align-items: flex-start;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-i18n="course_detail_learn3">Implement parallel route panels and overlay interceptors for modal dashboards.</span>
+                      </li>
+                      <li style="display: flex; gap: 0.5rem; align-items: flex-start;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span data-i18n="course_detail_learn4">Secure transaction actions against CSRF and injection risks.</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab Panel: Instructor -->
+              <div class="tabs-panel" id="instructor-tab" role="tabpanel" aria-labelledby="tab-instructor">
+                <div style="display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap;">
+                  <img src="https://picsum.photos/seed/instructor1/300/300" alt="Marcus Chen Portrait" data-i18n-alt="blog_post_alt_instructor" style="width: 150px; height: 150px; border-radius: var(--radius-md); object-fit: cover;">
+                  <div style="flex: 1; min-width: 250px;">
+                    <h3 style="margin-bottom: 0.25rem;" data-i18n="instructor_marcus">Marcus Chen</h3>
+                    <div style="font-size: 0.9rem; color: var(--accent-primary); font-weight: 600; text-transform: uppercase; margin-bottom: 1rem;" data-i18n="instructor_marcus_role">Principal Systems Architect</div>
+                    <p style="margin-bottom: 1.5rem;" data-i18n="course_detail_instructor_bio_long">
+                      Marcus has spent over 15 years developing high-availability services and browser engines at tech giants like Netflix and Google. He is a frequent contributor to open-source systems frameworks and speaks regularly at engineering conferences.
+                    </p>
+                    <div class="instructor-socials" style="justify-content: flex-start;">
+                      <a href="#" aria-label="LinkedIn Profile" data-i18n-aria-label="aria_linkedin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                      <a href="#" aria-label="Github Profile" data-i18n-aria-label="aria_github"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pricing Sidebar Column -->
+          <div>
+            <div class="glass-panel" style="position: sticky; top: 100px; padding: 2rem;">
+              <div style="margin-bottom: 1.5rem;">
+                <span style="font-size: 0.85rem; text-transform: uppercase; font-weight: 600; color: var(--text-muted);" data-i18n="course_detail_tuition_label">Total Tuition</span>
+                <div style="display: flex; align-items: flex-end; gap: 0.5rem; margin-top: 0.25rem;">
+                  <span class="font-mono" style="font-size: 2.5rem; font-weight: 800; color: var(--bg-dark); line-height: 1;" data-i18n="price">$189</span>
+                  <span class="font-mono" style="font-size: 1.15rem; text-decoration: line-through; color: var(--text-muted); margin-bottom: 0.25rem;" data-i18n="price">$249</span>
+                </div>
+              </div>
+
+              <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 2rem;">
+                <a href="checkout.html?course=nextjs-architecture" class="btn btn-primary btn-full" data-i18n="course_detail_btn_purchase">Purchase Enrollment</a>
+                <span style="font-size: 0.75rem; text-align: center; color: var(--text-muted); display: block;" data-i18n="course_detail_guarantee">14-Day Money-Back Guarantee</span>
+              </div>
+
+              <div>
+                <h4 style="font-size: 0.9rem; text-transform: uppercase; color: var(--bg-dark); margin-bottom: 1rem; border-bottom: 1px solid var(--border-light); padding-bottom: 0.5rem;" data-i18n="course_detail_includes_title">Program Includes</h4>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.9rem; color: var(--text-main);">
+                  <li style="display: flex; gap: 0.5rem; align-items: center;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><span data-i18n="course_detail_inc1">Full Lifetime Access</span></span>
+                  </li>
+                  <li style="display: flex; gap: 0.5rem; align-items: center;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><span data-i18n="course_detail_inc2">32 hours HD Video</span></span>
+                  </li>
+                  <li style="display: flex; gap: 0.5rem; align-items: center;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><span data-i18n="course_detail_inc3">Downloadable Source Code</span></span>
+                  </li>
+                  <li style="display: flex; gap: 0.5rem; align-items: center;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><span data-i18n="course_detail_inc4">Verified Digital Certificate</span></span>
+                  </li>
+                  <li style="display: flex; gap: 0.5rem; align-items: center;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span><span data-i18n="course_detail_inc5">Private Alumni Discord</span></span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer" id="global-footer"></footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+  <!-- Local Tabs Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const tabsBtns = document.querySelectorAll('.tabs-btn');
+      const tabsPanels = document.querySelectorAll('.tabs-panel');
+
+      tabsBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetPanelId = btn.getAttribute('aria-controls');
+
+          tabsBtns.forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          tabsPanels.forEach(p => p.classList.remove('active'));
+
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          
+          const targetPanel = document.getElementById(targetPanelId);
+          if (targetPanel) {
+            targetPanel.classList.add('active');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
